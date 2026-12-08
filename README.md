@@ -194,7 +194,7 @@ Databricks-Ecommerce-Lakehouse/
 ## Acknowledgements
 
 - **Dataset:** [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
-- **Learning reference:** [ZacTanner/Olist-E-Commerce-Data-Pipeline](https://github.com/ZacTanner/Olist-E-Commerce-Data-Pipeline)
+
 
 ---
 
